@@ -1,16 +1,16 @@
 ## Hi, I'm Elif 👋
 
-Managment Information Systems (MIS) undergraduate and **Siber Vatan** participant (ongoing), focused on software development, systems programming, and cybersecurity.
+Management Information Systems (MIS) undergraduate and **Siber Vatan** participant (ongoing), focused on software development, systems programming, and cybersecurity.
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** C, C++, R,
+- **Languages:** C, C++, R
 
 - **Databases:** SQL
 
-- **Tools & Environments:** Github, Linux (CLI), Wireshark, Microsoft Office (Excel, Word, PowerPoint, PowerBI)
+- **Tools & Environments:** GitHub, Linux (CLI), Wireshark, Microsoft Office (Excel, Word, PowerPoint, Power BI)
 
-### 🎯 Focuses Areas
-- Object-Oriented Programming (OPP) & Data Structures in C++
+### 🎯 Focus Areas
+- Object-Oriented Programming (OOP) & Data Structures in C++
 - Low-level programming & memory management in C
 - Relational databases & querying (SQL)
 - Cybersecurity fundamentals, networking & packet analysis (Siber Vatan - in progress)
