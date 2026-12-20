@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Elif 👋
 
-<!--
-**eliff-41/eliff-41** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Managment Information Systems (MIS) undergraduate and **Siber Vatan** participant (ongoing), focused on software development, systems programming, and cybersecurity.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+- **Languages:** C, C++, R,
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Databases:** SQL
+
+- **Tools & Environments:** Github, Linux (CLI), Wireshark, Microsoft Office (Excel, Word, PowerPoint, PowerBI)
+
+### 🎯 Focuses Areas
+- Object-Oriented Programming (OPP) & Data Structures in C++
+- Low-level programming & memory management in C
+- Relational databases & querying (SQL)
+- Cybersecurity fundamentals, networking & packet analysis (Siber Vatan - in progress)
+
+### 📫 Connect
+- **GitHub:** [eliff-41](https://github.com/eliff-41)
