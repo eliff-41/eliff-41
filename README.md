@@ -17,3 +17,4 @@ Management Information Systems (MIS) undergraduate and **Siber Vatan** participa
 
 ### 📫 Connect
 - **GitHub:** [eliff-41](https://github.com/eliff-41)
+- **Showcase:** [c-cpp-practice-showcase](https://github.com/eliff-41/c-cpp-practice-showcase) -C and C++ practice examples
